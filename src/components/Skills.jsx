@@ -25,7 +25,11 @@ export default function Skills() {
 
         <div
           className="skills-track flex gap-5 w-max animate-marquee"
-          style={{ animationPlayState: paused ? "paused" : "running" }}
+          style={{
+            animationPlayState: paused ? "paused" : "running",
+            // Durée liée au nombre de compétences : la vitesse reste constante.
+            animationDuration: `${Math.round(skills.length * 1.9)}s`,
+          }}
         >
           {loop.map((skill, i) => {
             const Icon = skill.icon;
