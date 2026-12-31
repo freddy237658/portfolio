@@ -2,6 +2,7 @@
 // "id" est la clé stable qui relie chaque projet à sa description traduite
 // dans src/i18n/fr.js et src/i18n/en.js (projects.items.<id>.description).
 // "live" et "github" peuvent rester vides : le bouton est alors masqué.
+// "privateRepo: true" affiche une icône GitHub grisée et non cliquable (dépôt privé).
 // Les autres champs (titre, image, tech, liens) sont identiques dans les 2 langues.
 // L'ordre compte : les 6 premiers projets sont affichés sur la page d'accueil.
 const projects = [
@@ -11,7 +12,8 @@ const projects = [
     image: "/images/projects/eazlypost.jpg",
     tech: ["Nest.js","Next.js","jTailwind","TypeScript","PostgreSQL","Turborepo","Prisma ORM","pnpm workspaces" ,"docker"],
     live: "https://eazlypost.com",
-    github: "https://github.com/Best-Corp/FrontendEazlyPost",
+    github: "",
+    privateRepo: true,
   },
   {
     id: "plexis",
@@ -27,8 +29,8 @@ const projects = [
     title: "LettreAI",
     image: "/images/projects/LettreAI.jpg",
     tech: ["React", "Laravel", "docker", "MySQL", "Tailwind", "TypeScript"],
-    live: "https://lettres-8etyc23jh-freddy-nya.vercel.app",
-    github: "https://github.com/freddy237658/lettresIA",
+    live: "https://lettres.lenuxwood.com/",
+    github: "https://github.com/freddy237658/lettreAIMonorepos",
   },
   {
     id: "lenuxwood",
@@ -45,14 +47,15 @@ const projects = [
     tech: ["Next.js"],
     live: "https://legrenier.cm/",
     github: "",
+    privateRepo: true,
   },
   {
     id: "innovpointage",
     title: "InnovPointage",
     image: "/images/projects/innovpointage.jpg",
-    tech: [],
+    tech: ["Laravel", "React", "TypeScript", "Tailwind", "PostgreSQL", "Astro", "PWA", "Docker"],
     live: "https://innovpointage.lenuxwood.com/",
-    github: "",
+    github: "https://github.com/freddy237658/Application-de-GRH",
   },
   {
     id: "innovtech",
@@ -76,7 +79,8 @@ const projects = [
     image: "/images/projects/djelica.jpg",
     tech: ["Express.js", "Next.js", "MySQL","jTailwind","TypeScript","PostgreSQL","Turborepo","Prisma ORM","pnpm workspaces" ,"docker"],
     live: "https://djelica.com",
-    github: "https://github.com/Best-Corp/Djelica",
+    github: "",
+    privateRepo: true,
   },
   {
     id: "lims3",

@@ -51,6 +51,7 @@ const fr = {
     seeMore: "Voir plus",
     viewProject: "Voir le projet",
     sourceCode: "Code source",
+    privateRepo: "Code source privé",
     items: {
       innovpointage: {
         description:

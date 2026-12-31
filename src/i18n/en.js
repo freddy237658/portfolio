@@ -50,6 +50,7 @@ const en = {
     seeMore: "See more",
     viewProject: "View project",
     sourceCode: "Source code",
+    privateRepo: "Private source code",
     items: {
       innovpointage: {
         description:

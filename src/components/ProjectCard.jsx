@@ -53,6 +53,17 @@ export default function ProjectCard({ project: p }) {
             <Github size={18} />
           </a>
           )}
+          {/* Dépôt privé : icône grisée, non cliquable */}
+          {!p.github && p.privateRepo && (
+          <span
+            role="img"
+            className="p-2 rounded-xl border border-white/10 text-ink-muted opacity-60 cursor-not-allowed"
+            title={t("projects.privateRepo")}
+            aria-label={t("projects.privateRepo")}
+          >
+            <Github size={18} />
+          </span>
+          )}
         </div>
       </div>
     </div>
