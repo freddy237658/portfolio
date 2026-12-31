@@ -1,24 +1,21 @@
 // ---------------------------------------------------------------
 // Section Contact : affiche mes coordonnées + un formulaire dont
-// les messages sont enregistrés dans la base Supabase (table "contacts")
+// les messages me sont envoyés par email (voir api/contact.js)
 // ---------------------------------------------------------------
 import { useState } from "react";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
-import { FaWhatsapp, FaFacebookF, FaTiktok, FaInstagram } from "react-icons/fa6";
+import { FaWhatsapp, FaInstagram } from "react-icons/fa6";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
-import { supabase } from "../lib/supabase.js"; // client Supabase (voir src/lib/supabase.js)
 
 // Liste des réseaux sociaux affichés sous mes coordonnées
 const socials = [
   { label: "WhatsApp", href: "https://wa.me/237653486428", Icon: FaWhatsapp },
-  { label: "Facebook", href: "https://facebook.com/Freddy Nya", Icon: FaFacebookF },
-  { label: "TikTok", href: "https://tiktok.com/@ton-pseudo", Icon: FaTiktok },
   { label: "Instagram", href: "https://instagram.com/nyafreddyraoul20", Icon: FaInstagram },
 ];
 
 // Valeurs de départ du formulaire (sert aussi à le vider après l'envoi)
 // "website" est un champ piège anti-spam : un vrai visiteur ne le voit jamais
-const initialForm = { name: "", email: "", subject: "", message: "", website: "" };
+const initialForm = { name: "", email: "", phone: "", subject: "", message: "", website: "" };
 
 export default function Contact() {
   // Fonction de traduction (FR/EN) fournie par le contexte de langue
@@ -30,7 +27,7 @@ export default function Contact() {
   // État de l'envoi : "idle" (rien), "sending" (en cours), "success" ou "error"
   const [status, setStatus] = useState("idle");
 
-  // Met à jour le champ modifié (name, email, subject, message...)
+  // Met à jour le champ modifié (name, email, phone, subject, message...)
   const handleChange = (e) =>
     setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
 
@@ -43,17 +40,17 @@ export default function Contact() {
 
     setStatus("sending");
 
-    // Enregistrement du message dans la table "contacts" de Supabase
-    const { error } = await supabase.from("contacts").insert({
-      name: form.name.trim(),
-      email: form.email.trim(),
-      subject: form.subject.trim(),
-      message: form.message.trim(),
-    });
-
-    // En cas d'erreur : on l'affiche dans la console et on prévient le visiteur
-    if (error) {
-      console.error("Erreur Supabase :", error);
+    // Envoi du formulaire à la fonction serveur, qui m'écrit un email
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      if (!response.ok) throw new Error(`Statut ${response.status}`);
+      await response.json(); // une page HTML ici = fonction absente -> erreur
+    } catch (error) {
+      console.error("Erreur d'envoi :", error);
       setStatus("error");
       return;
     }
@@ -158,15 +155,29 @@ export default function Contact() {
             />
           </div>
 
-          {/* Sujet (facultatif) */}
-          <input
-            name="subject"
-            value={form.subject}
-            onChange={handleChange}
-            placeholder={t("contact.subjectPlaceholder")}
-            maxLength={150}
-            className="w-full bg-bg-soft border border-white/10 rounded-xl px-4 py-3 text-sm outline-none focus:border-accent/50"
-          />
+          <div className="grid sm:grid-cols-2 gap-4">
+            {/* Téléphone (facultatif) */}
+            <input
+              name="phone"
+              type="tel"
+              autoComplete="tel"
+              value={form.phone}
+              onChange={handleChange}
+              placeholder={t("contact.phonePlaceholder")}
+              pattern="\+?[0-9 \(\).\-]{6,}"
+              maxLength={30}
+              className="bg-bg-soft border border-white/10 rounded-xl px-4 py-3 text-sm outline-none focus:border-accent/50"
+            />
+            {/* Sujet (facultatif) */}
+            <input
+              name="subject"
+              value={form.subject}
+              onChange={handleChange}
+              placeholder={t("contact.subjectPlaceholder")}
+              maxLength={150}
+              className="bg-bg-soft border border-white/10 rounded-xl px-4 py-3 text-sm outline-none focus:border-accent/50"
+            />
+          </div>
 
           {/* Message */}
           <textarea

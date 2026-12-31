@@ -80,10 +80,6 @@ const fr = {
         description:
           "Plateforme de gestion des réseaux sociaux : création, programmation et suivi des publications depuis un seul espace.",
       },
-      fredschool: {
-        description:
-          "Application complète de gestion d'une école : élèves, notes, emplois du temps et paiements.",
-      },
       lettreai: {
         description:
           "Plateforme web intelligente de création, personnalisation et génération de lettres et documents administratifs avec assistance IA.",
@@ -98,7 +94,7 @@ const fr = {
       },
       collectionapp: {
         description:
-          "Système de colletion de données et d'informations sur le devis et la facturation des clients.",
+          "Application de collecte de données pour la menuiserie Lenuxwood : infos client, meuble, dimensions, bois et prix estimé.",
       },
     },
   },
@@ -168,10 +164,14 @@ const fr = {
     socials: "Réseaux sociaux",
     namePlaceholder: "Votre nom",
     emailPlaceholder: "Votre email",
+    phonePlaceholder: "Votre téléphone (facultatif)",
     subjectPlaceholder: "Sujet",
     messagePlaceholder: "Votre message",
     send: "Envoyer le message",
-    defaultSubject: "Contact depuis le portfolio",
+    sending: "Envoi en cours...",
+    success: "Merci ! Votre message est bien envoyé, je vous réponds rapidement.",
+    error:
+      "Le message n'a pas pu être envoyé. Écrivez-moi directement à freddynya611@gmail.com.",
   },
   projectsPage: {
     back: "Retour à l'accueil",
@@ -183,7 +183,7 @@ const fr = {
   },
   footer: {
     rights: "Tous droits réservés.",
-    made: "Développé avec ❤️ 🦾 et passion",
+    made: "Conçu et codé avec soin à Douala, Cameroun",
   },
   scrollTop: "Retour en haut",
 };

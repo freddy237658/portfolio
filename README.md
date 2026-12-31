@@ -23,7 +23,18 @@ Ouvre le lien affiché (ex: http://localhost:5173).
 - `src/data/education.js` → ton parcours scolaire
 - `src/components/Contact.jsx` → ton email/téléphone/ville
 
-## 4. Héberger sur GitHub Pages
+## 4. Recevoir les messages du formulaire par email
+
+Le formulaire appelle `api/contact.js` (fonction serveur Vercel), qui envoie un email via Gmail.
+
+1. Active la validation en deux étapes sur ton compte Google.
+2. Crée un mot de passe d'application : https://myaccount.google.com/apppasswords
+3. Dans Vercel → Settings → Environment Variables, ajoute `GMAIL_USER` et `GMAIL_APP_PASSWORD`, puis redéploie.
+4. En local : copie `.env.example` en `.env`, remplis-le, puis lance `npm run dev`.
+
+Le formulaire ne fonctionne pas sur GitHub Pages, qui n'exécute pas de fonctions serveur.
+
+## 5. Héberger sur GitHub Pages
 
 1. Crée un dépôt GitHub, par exemple `mon-portfolio`.
 2. Dans `vite.config.js`, remplace :

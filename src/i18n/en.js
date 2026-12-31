@@ -79,10 +79,6 @@ const en = {
         description:
           "Social media management platform: create, schedule and track posts from a single workspace.",
       },
-      fredschool: {
-        description:
-          "Complete school management application: students, grades, timetables and payments.",
-      },
       lettreai: {
         description:
           "Smart web platform for creating, customizing and generating letters and administrative documents with AI assistance.",
@@ -97,7 +93,7 @@ const en = {
       },
       collectionapp: {
         description:
-          "System for collecting data and information on client quotes and invoices.",
+          "Data collection app for the Lenuxwood carpentry workshop: client details, furniture, dimensions, wood type and estimated price.",
       },
     },
   },
@@ -166,10 +162,14 @@ const en = {
     socials: "Social media",
     namePlaceholder: "Your name",
     emailPlaceholder: "Your email",
+    phonePlaceholder: "Your phone (optional)",
     subjectPlaceholder: "Subject",
     messagePlaceholder: "Your message",
     send: "Send message",
-    defaultSubject: "Contact from portfolio",
+    sending: "Sending...",
+    success: "Thank you! Your message has been sent, I'll get back to you soon.",
+    error:
+      "Your message could not be sent. Please email me directly at freddynya611@gmail.com.",
   },
   projectsPage: {
     back: "Back to home",
@@ -181,7 +181,7 @@ const en = {
   },
   footer: {
     rights: "All rights reserved.",
-    made: "Crafted with ❤️ 🦾 and passion",
+    made: "Designed and coded with care in Douala, Cameroon",
   },
   scrollTop: "Back to top",
 };

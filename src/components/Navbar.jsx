@@ -51,7 +51,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-3">
           <LanguageToggle />
           <a
-            href="https://github.com/ton-pseudo"
+            href="https://github.com/freddy237658"
             target="_blank"
             rel="noreferrer"
             className="p-2 rounded-lg border border-white/10 text-ink-muted hover:text-accent hover:border-accent/50 transition"
@@ -60,7 +60,7 @@ export default function Navbar() {
             <Github size={18} />
           </a>
           <a
-            href="https://linkedin.com/in/ton-profil"
+            href="https://www.linkedin.com/in/freddy-nya-277483346"
             target="_blank"
             rel="noreferrer"
             className="p-2 rounded-lg border border-white/10 text-ink-muted hover:text-accent hover:border-accent/50 transition"

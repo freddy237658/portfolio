@@ -77,7 +77,7 @@ export default function Hero() {
         </p>
 
         <div className="mt-8 flex flex-wrap gap-4">
-          <a href="/cv/cv-freddy.pdf" className="btn-primary">
+          <a href="#projets" className="btn-primary">
             <Rocket size={18} /> {t("hero.viewProjects")}
           </a>
           <a href="#contact" className="btn-outline">
@@ -95,7 +95,7 @@ export default function Hero() {
           >
             <Github size={18} /> GitHub
           </a>
-          <a href="https://www.linkedin.com/in/freddy-nya-277483346?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+          <a href="https://www.linkedin.com/in/freddy-nya-277483346"
             target="_blank"
             rel="noreferrer"
             className="btn-outline !border-white/10"
