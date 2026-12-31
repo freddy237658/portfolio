@@ -10,7 +10,7 @@ export default function ProjectCard({ project: p }) {
         <img
           src={p.image}
           alt={p.title}
-          className="w-full h-44 object-cover transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-44 object-cover object-top transition-transform duration-500 group-hover:scale-105"
         />
       </div>
               <div className="p-5">
@@ -30,7 +30,9 @@ export default function ProjectCard({ project: p }) {
           ))}
         </div>
 
+        {/* Un lien vide dans projects.js masque le bouton correspondant */}
         <div className="flex gap-3 mt-5">
+          {p.live && (
           <a
             href={p.live}
             target="_blank"
@@ -39,6 +41,8 @@ export default function ProjectCard({ project: p }) {
           >
             <ExternalLink size={16} /> {t("projects.viewProject")}
           </a>
+          )}
+          {p.github && (
           <a
             href={p.github}
             target="_blank"
@@ -48,6 +52,7 @@ export default function ProjectCard({ project: p }) {
           >
             <Github size={18} />
           </a>
+          )}
         </div>
       </div>
     </div>

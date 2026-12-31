@@ -51,13 +51,33 @@ const en = {
     viewProject: "View project",
     sourceCode: "Source code",
     items: {
+      innovpointage: {
+        description:
+          "Employee time tracking with QR badges on a tablet, with photo capture: managers see who is present, late or absent.",
+      },
+      innovtech: {
+        description:
+          "Official website of INNOVTECH, a digital solutions company: services, expertise, work and project requests, in French and English.",
+      },
+      legrenier: {
+        description:
+          "Cameroonian marketplace for buying and selling online: verified shops, secure payment and delivery.",
+      },
+      portfolio: {
+        description:
+          "My bilingual personal website: projects, skills, background and contact form.",
+      },
+      plexis: {
+        description:
+          "School management software for educational institutions.",
+      },
       djelica: {
         description:
           "Digital application and management platform dedicated to restaurateurs in Africa.",
       },
       eazlypost: {
         description:
-          "Complete school management application: students, grades, timetables and payments.",
+          "Social media management platform: create, schedule and track posts from a single workspace.",
       },
       fredschool: {
         description:
@@ -69,11 +89,11 @@ const en = {
       },
       lims3: {
         description:
-          "Employee management system: attendance, leave, contracts and pay slips.",
+          "Scientific laboratory management system: analyses, operations, maintenance and reports.",
       },
       lenuxwood: {
         description:
-          "Employee management system: attendance, leave, contracts and pay slips.",
+          "Website for a carpentry and furniture company: catalogue, completed work and quote requests.",
       },
       collectionapp: {
         description:

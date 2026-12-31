@@ -52,13 +52,33 @@ const fr = {
     viewProject: "Voir le projet",
     sourceCode: "Code source",
     items: {
+      innovpointage: {
+        description:
+          "Solution de pointage des employés par badge QR sur tablette, avec photo : présences, retards et absences visibles par les responsables.",
+      },
+      innovtech: {
+        description:
+          "Site web officiel d'INNOVTECH, entreprise de solutions numériques : services, expertises, réalisations et demande de projet, en français et en anglais.",
+      },
+      legrenier: {
+        description:
+          "Marketplace camerounaise pour acheter et vendre en ligne : boutiques vérifiées, paiement sécurisé et livraison.",
+      },
+      portfolio: {
+        description:
+          "Mon site personnel bilingue : projets, compétences, parcours et formulaire de contact.",
+      },
+      plexis: {
+        description:
+          "Logiciel de gestion scolaire destiné aux établissements.",
+      },
       djelica: {
         description:
           "Application et plateforme digitale de gestion dédiée aux restaurateurs en Afrique.",
       },
       eazlypost: {
         description:
-          "Application complète de gestion d'une école : élèves, notes, emplois du temps et paiements.",
+          "Plateforme de gestion des réseaux sociaux : création, programmation et suivi des publications depuis un seul espace.",
       },
       fredschool: {
         description:
@@ -70,11 +90,11 @@ const fr = {
       },
       lims3: {
         description:
-          "Système de gestion des employés : pointage, congés, contrats et fiches de paie.",
+          "Système de gestion de laboratoire scientifique : analyses, opérations, maintenance et rapports.",
       },
       lenuxwood: {
         description:
-          "Système de gestion des employés : pointage, congés, contrats et fiches de paie.",
+          "Site d'une entreprise de menuiserie et d'ameublement : catalogue, réalisations et demande de devis.",
       },
       collectionapp: {
         description:
